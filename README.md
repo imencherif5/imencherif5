@@ -18,12 +18,10 @@
 - C / C++
 - Java
 - Dart
-- Python
 
 **Embedded Systems**
 - Arduino
 - ESP32
-- Raspberry Pi
 
 **Mobile Development**
 - Android Studio
